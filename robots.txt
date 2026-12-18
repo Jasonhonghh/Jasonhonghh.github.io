@@ -1,1 +1,3 @@
 User-agent: *
+Disallow:
+Sitemap: https://jasonhonghh.github.io/sitemap.xml
